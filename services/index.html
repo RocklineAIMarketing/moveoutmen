@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moving Services | Move Out Men | Tinley Park, IL</title>
+  <meta name="description" content="Local moves, long distance moves, packing, loading and unloading, commercial moves and specialty items from Move Out Men in Tinley Park, IL. Call 630-626-4641.">
+</head>
+<body>
+
+<!-- ============ COPY FROM HERE: HEADER + HERO (paste right after your opening <body> tag) ============ -->
+<script>document.documentElement.classList.add('mom-js')</script>
+<style>
+  body{margin:0}
+  .mom-header{--ink:#0B0B0B;--blue:#1F5FD9;--blue-dark:#1749A8;--blanket:#EEF1F4;--line:#D6DCE3;
+    position:relative;background:var(--ink);color:#fff;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .mom-header *,.mom-header *::before,.mom-header *::after{box-sizing:border-box}
+  .mom-header a{color:inherit;text-decoration:none}
+  .mom-header ul{list-style:none;margin:0;padding:0}
+  .mom-header :focus-visible{outline:3px solid #fff;outline-offset:2px}
+  .mom-wrap{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 20px}
+  .mom-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* ---- Photo layer (flips in) ---- */
+  .mom-bg{position:absolute;inset:0;z-index:0;overflow:hidden;perspective:1400px}
+  .mom-card{position:absolute;inset:0;transform-origin:top center;backface-visibility:hidden;background:linear-gradient(135deg,var(--blue),var(--ink))}
+  .mom-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .mom-card img[hidden]{display:none}
+  .mom-shade{position:absolute;inset:0;background:linear-gradient(rgba(11,11,11,.7),rgba(11,11,11,.45) 45%,rgba(11,11,11,.65))}
+
+  /* ---- Top row: phone | quote ---- */
+  .mom-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+  .mom-phone{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;text-shadow:0 2px 4px rgba(0,0,0,.45),0 4px 14px rgba(0,0,0,.55)}
+  .mom-right{display:flex;align-items:center}
+  .mom-ph{display:flex;align-items:center;justify-content:center;border:2px dashed rgba(255,255,255,.7);border-radius:6px;background:rgba(255,255,255,.12);color:#fff;font-size:.8rem;font-weight:600}
+  .has-photo>.mom-ph{display:none}
+  .mom-quote{display:inline-block;background:var(--blue);color:#fff!important;font-weight:800;padding:12px 22px;border-radius:8px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:background .2s,transform .2s}
+  .mom-quote:hover{background:var(--blue-dark);transform:translateY(-1px)}
+  .mom-toggle{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border:0;border-radius:8px;background:rgba(0,0,0,.4);cursor:pointer}
+  .mom-bars,.mom-bars::before,.mom-bars::after{display:block;width:22px;height:2.5px;background:#fff;border-radius:2px;transition:transform .2s}
+  .mom-bars{position:relative}
+  .mom-bars::before,.mom-bars::after{content:"";position:absolute;left:0}
+  .mom-bars::before{top:-7px}
+  .mom-bars::after{top:7px}
+  .mom-header.is-open .mom-bars{background:transparent}
+  .mom-header.is-open .mom-bars::before{top:0;transform:rotate(45deg)}
+  .mom-header.is-open .mom-bars::after{top:0;transform:rotate(-45deg)}
+
+  /* ---- Hero lines ---- */
+  .mom-hero{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;min-height:clamp(280px,40vh,420px);padding:32px 20px 48px}
+  .mom-hero-in{display:flex;flex-direction:column;align-items:center;gap:clamp(12px,2.2vw,22px);text-align:center;max-width:900px}
+  .mom-hero-in>*{margin:0}
+  /* Layered shadows: tight edge shadow + soft mid glow + wide ambient shadow */
+  .mom-l1{font-size:clamp(2.6rem,7vw,5rem);line-height:1;font-weight:800;letter-spacing:-.02em;
+    text-shadow:0 2px 3px rgba(0,0,0,.5),0 6px 18px rgba(0,0,0,.55),0 14px 44px rgba(0,0,0,.45)}
+  .mom-l2,.mom-l4{font-size:clamp(1.2rem,2.8vw,1.9rem);line-height:1.25;font-weight:600;
+    text-shadow:0 2px 3px rgba(0,0,0,.5),0 5px 16px rgba(0,0,0,.55),0 10px 32px rgba(0,0,0,.4)}
+  .mom-l3{display:flex;align-items:center;justify-content:center;min-height:clamp(80px,14vw,150px)}
+  .mom-l3 img{display:block;max-height:clamp(80px,14vw,150px);max-width:min(78vw,420px);width:auto;height:auto;filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))}
+  .mom-l3 img[hidden]{display:none}
+  .mom-l3:hover img{opacity:.9}
+  .mom-l3 .mom-ph{width:min(78vw,300px);height:clamp(80px,14vw,130px);font-size:.9rem}
+
+  /* ---- Animation (only with JavaScript, so nothing is ever hidden without it) ---- */
+  .mom-js .mom-card{opacity:0;transform:rotateX(-90deg)}
+  .mom-js .mom-hero-in>*{opacity:0}
+  .mom-header.is-flipping .mom-card{animation:mom-flip 1.15s cubic-bezier(.22,.8,.3,1) forwards}
+  @keyframes mom-flip{0%{transform:rotateX(-90deg);opacity:0}12%{opacity:1}65%{transform:rotateX(7deg)}82%{transform:rotateX(-2.5deg)}100%{transform:rotateX(0);opacity:1}}
+  .mom-header.is-landed .mom-card{opacity:1;transform:none;animation:none}
+  .mom-header.is-landed .mom-hero-in>*{animation:mom-rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .mom-header.is-landed .mom-l2{animation-delay:.14s}
+  .mom-header.is-landed .mom-l3{animation-delay:.28s}
+  .mom-header.is-landed .mom-l4{animation-delay:.42s}
+  @keyframes mom-rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    .mom-js .mom-card{opacity:1;transform:none}
+    .mom-js .mom-hero-in>*{opacity:1}
+    .mom-header.is-flipping .mom-card,.mom-header.is-landed .mom-hero-in>*{animation:none}
+  }
+
+  /* ---- Mobile ---- */
+  @media (max-width:959px){
+    .mom-phone{width:46px;height:46px;justify-content:center;background:var(--blue);border-radius:8px;text-shadow:none}
+    .mom-phone span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    .mom-right>.mom-quote{display:none}
+    .mom-nav{position:absolute;z-index:5;left:0;right:0;top:72px;background:#fff;color:var(--ink);border-top:1px solid var(--line);max-height:0;overflow:hidden;visibility:hidden;transition:max-height .28s ease,visibility 0s .28s}
+    .mom-header.is-open .mom-nav{max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow-y:auto;visibility:visible;transition:max-height .28s ease}
+    .mom-header :focus-visible{outline-color:var(--blue)}
+    .mom-menu{padding:8px 20px 20px}
+    .mom-menu li{border-bottom:1px solid var(--line)}
+    .mom-menu li>a:not(.mom-quote){display:block;padding:15px 4px;font-size:1.05rem;font-weight:600}
+    .mom-menu a[aria-current="page"]{box-shadow:inset 3px 0 0 var(--blue);padding-left:12px!important}
+  }
+
+  /* ---- Desktop: glass nav bar sits along the bottom of the hero photo ---- */
+  @media (min-width:960px){
+    .mom-header{display:flex;flex-direction:column}
+    .mom-top{order:1;width:100%;min-height:96px}
+    .mom-toggle{display:none}
+
+    /* Hero text sits a little higher: extra bottom padding pushes it up */
+    .mom-hero{order:2;flex:1;padding:8px 20px 88px}
+
+    .mom-nav{order:3;position:relative;z-index:2;
+      background:linear-gradient(rgba(11,11,11,.38),rgba(11,11,11,.72));
+      -webkit-backdrop-filter:blur(10px) saturate(120%);backdrop-filter:blur(10px) saturate(120%);
+      border-top:1px solid rgba(255,255,255,.22);
+      border-bottom:4px solid var(--blue)}
+    .mom-menu{display:flex;justify-content:center;gap:6px}
+    .mom-menu>li>a{position:relative;display:block;padding:19px 26px;color:#fff;font-weight:600;font-size:.9rem;
+      letter-spacing:.09em;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.6);transition:background .2s}
+    .mom-menu>li>a::after{content:"";position:absolute;left:26px;right:26px;bottom:10px;height:2px;background:#fff;
+      transform:scaleX(0);transform-origin:center;transition:transform .25s ease}
+    .mom-menu>li>a:hover{background:rgba(255,255,255,.1)}
+    .mom-menu>li>a:hover::after,.mom-menu a[aria-current="page"]::after{transform:scaleX(1)}
+  }
+</style>
+
+<header class="mom-header" id="mom-header">
+
+  <!-- PHOTO: comes from the Google Sheet row "Hero Photo" -->
+  <div class="mom-bg" aria-hidden="true">
+    <div class="mom-card">
+      <img data-photo="Hero Photo" data-size="w1920" data-drive="" alt="" hidden>
+      <div class="mom-shade"></div>
+    </div>
+  </div>
+
+  <!-- TOP ROW: phone on the left, quote button on the right -->
+  <div class="mom-wrap mom-top">
+    <a class="mom-phone" href="tel:+16306264641" aria-label="Call Move Out Men at 630-626-4641">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+      <span>630-626-4641</span>
+    </a>
+
+
+    <div class="mom-right">
+      <a class="mom-quote" href="https://moveoutmen.net/contact">Request a quote</a>
+      <button class="mom-toggle" type="button" aria-expanded="false" aria-controls="mom-nav">
+        <span class="mom-bars" aria-hidden="true"></span>
+        <span class="mom-sr">Menu</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- NAVIGATION ROW -->
+  <nav class="mom-nav" id="mom-nav" aria-label="Main">
+    <div class="mom-wrap">
+      <ul class="mom-menu">
+        <li><a href="https://moveoutmen.net/">Home</a></li>
+        <li><a href="https://moveoutmen.net/about-us">About Us</a></li>
+        <li><a href="https://moveoutmen.net/services">Services</a></li>
+        <li><a href="https://moveoutmen.net/service-areas">Service Areas</a></li>
+        <li><a href="https://moveoutmen.net/faqs">FAQs</a></li>
+        <li><a href="https://moveoutmen.net/contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO LINES (inner-page version: page title + one line) -->
+  <div class="mom-hero">
+    <div class="mom-hero-in">
+      <h1 class="mom-l1">Our Services</h1>
+      <p class="mom-l2">Careful Moving Help for Every Situation</p>
+    </div>
+  </div>
+</header>
+
+<script>
+(function () {
+  /* ===== EDIT THIS: your Google Sheet, published as CSV (File > Share > Publish to web) =====
+     Column A = spot name (Hero Photo, Hero Logo), column B = Google Drive link.
+     No Sheet yet? Leave it empty and paste a Drive link into that image's data-drive instead. */
+  var SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTgUBeD7uW-35jjVCXv0PUxZakZ__3rqiN8vcPjxaD1MMDu5MuXXEj_bYRIGIMcWFSwIFnRLawkrYNP/pub?gid=0&single=true&output=csv';
+  /* ========================================================================================= */
+
+  var h = document.getElementById('mom-header');
+
+  /* Mobile menu */
+  var btn = h.querySelector('.mom-toggle');
+  function setMenu(open) { h.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', String(open)); }
+  btn.addEventListener('click', function () { setMenu(!h.classList.contains('is-open')); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  document.addEventListener('click', function (e) { if (!h.contains(e.target)) setMenu(false); });
+
+  /* Highlight the current page */
+  var here = location.pathname.replace(/\/$/, '') || '/';
+  h.querySelectorAll('.mom-menu a').forEach(function (a) {
+    if (a.hostname !== location.hostname) return;
+    if ((a.pathname.replace(/\/$/, '') || '/') === here) a.setAttribute('aria-current', 'page');
+  });
+
+  /* Hero: wait for the photo, flip it in, then reveal the four lines */
+  var photo = h.querySelector('.mom-card img');
+  var card = h.querySelector('.mom-card');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var started = false;
+  function land() { h.classList.remove('is-flipping'); h.classList.add('is-landed'); }
+  function start() {
+    if (started) return; started = true;
+    if (reduce) { land(); return; }
+    h.classList.add('is-flipping');
+    card.addEventListener('animationend', function (e) { if (e.animationName === 'mom-flip') land(); });
+    setTimeout(land, 1800);
+  }
+  photo.addEventListener('momphoto', start);
+  setTimeout(start, 3500);
+
+  /* Photos from Google Drive */
+  var imgs = Array.prototype.slice.call(h.querySelectorAll('img[data-photo]'));
+  function drive(link, size) {
+    link = (link || '').trim();
+    if (!link) return '';
+    var m = link.match(/\/file\/d\/([\w-]+)/) || link.match(/[?&]id=([\w-]+)/) || link.match(/\/d\/([\w-]+)/);
+    return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=' + (size || 'w1200') : link;
+  }
+  function parseCSV(t) {
+    var rows = [], row = [], cell = '', q = false, i, c;
+    for (i = 0; i < t.length; i++) {
+      c = t[i];
+      if (q) { if (c === '"' && t[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') q = false; else cell += c; }
+      else if (c === '"') q = true;
+      else if (c === ',') { row.push(cell); cell = ''; }
+      else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += c;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  function done(img) { img.dispatchEvent(new CustomEvent('momphoto')); }
+  function apply(img, url) {
+    if (!url) { done(img); return; }
+    img.onload = function () { img.hidden = false; img.parentElement.classList.add('has-photo'); done(img); };
+    img.onerror = function () { console.warn('Photo could not be loaded:', url); done(img); };
+    img.src = url;
+  }
+  function run(map) {
+    imgs.forEach(function (img) {
+      var key = img.getAttribute('data-photo').trim().toLowerCase();
+      apply(img, drive(map[key] || img.getAttribute('data-drive'), img.getAttribute('data-size')));
+    });
+  }
+  if (!SHEET_CSV_URL) { run({}); return; }
+  fetch(SHEET_CSV_URL)
+    .then(function (r) { return r.text(); })
+    .then(function (t) {
+      var map = {};
+      parseCSV(t).forEach(function (r) { if (r[0] && r[1]) map[r[0].trim().toLowerCase()] = r[1].trim(); });
+      run(map);
+    })
+    .catch(function () { run({}); });
+})();
+</script>
+<!-- ============ COPY TO HERE ============ -->
+
+<!-- ============ SERVICES PAGE BODY ============ -->
+<style>
+  .mom-sv{--ink:#0B0B0B;--blue:#1F5FD9;--blue-dark:#1749A8;--blanket:#EEF1F4;--line:#D6DCE3;
+    position:relative;z-index:1;background:#fff;color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .mom-sv *,.mom-sv *::before,.mom-sv *::after{box-sizing:border-box}
+  .mom-sv ul{list-style:none;margin:0;padding:0}
+  .mom-sv-wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+
+  /* Intro */
+  .mom-sv-intro{background:var(--blanket);box-shadow:0 -6px 18px rgba(0,0,0,.12);padding:52px 0 60px;text-align:center;position:relative}
+  .mom-sv-eyebrow{margin:0 0 6px;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+  .mom-sv-h2{margin:0 0 14px;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;font-weight:800;letter-spacing:-.015em}
+  .mom-sv-lead{max-width:700px;margin:0 auto;font-size:1.08rem;line-height:1.6;color:#4A5563}
+
+  /* Jump links */
+  .mom-sv-jump{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+  .mom-sv-jump a{display:inline-block;padding:10px 18px;border-radius:999px;background:#fff;border:1px solid var(--line);
+    color:var(--ink);font-size:.9rem;font-weight:700;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+  .mom-sv-jump a:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+  .mom-sv-jump a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+  /* Service rows */
+  .mom-sv-list{padding:24px 0 56px}
+  .mom-sv-row{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;padding:44px 0;border-bottom:1px solid var(--line);scroll-margin-top:24px}
+  .mom-sv-row:last-child{border-bottom:0}
+  .mom-sv-fig{position:relative}
+  .mom-sv-media{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;overflow:hidden;border-radius:16px;
+    background:linear-gradient(135deg,var(--blue),var(--blue-dark) 60%,var(--ink));color:#fff;
+    box-shadow:0 2px 4px rgba(0,0,0,.06),0 14px 34px rgba(11,11,11,.16)}
+  .mom-sv-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);display:block}
+  .mom-sv-media img[hidden]{display:none}
+  .mom-sv-ico{width:72px;height:72px;display:block;opacity:.9}
+  .has-photo>.mom-sv-ico{display:none}
+  .mom-sv-num{margin:0 0 6px;font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+  .mom-sv-name{margin:0 0 12px;font-size:clamp(1.4rem,2.8vw,1.9rem);line-height:1.2;font-weight:800;letter-spacing:-.01em}
+  .mom-sv-text{margin:0 0 16px;font-size:1.02rem;line-height:1.6;color:#4A5563}
+  .mom-sv-pts{display:grid;gap:10px;margin:0}
+  .mom-sv-pts li{display:flex;align-items:flex-start;gap:10px;font-size:.98rem;line-height:1.45;font-weight:600}
+  .mom-sv-pts svg{flex:none;width:22px;height:22px;margin-top:1px;color:var(--blue)}
+  .mom-sv-link{display:flex;align-items:center;justify-content:center;gap:10px;width:fit-content;min-height:50px;margin:34px auto 0;padding:0 30px;
+    border:2px solid var(--blue);border-radius:8px;background:transparent;color:var(--blue);font-size:.95rem;font-weight:800;letter-spacing:.01em;text-decoration:none;
+    transition:background .2s,color .2s,transform .2s}
+  .mom-sv-link svg{width:18px;height:18px;display:block;transition:transform .25s ease}
+  .mom-sv-link:hover{background:var(--blue);color:#fff;transform:translateY(-2px)}
+  .mom-sv-link:hover svg{transform:translateX(4px)}
+  .mom-sv-link:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+  @media (min-width:900px){
+    .mom-sv-row{grid-template-columns:1fr 1fr;gap:56px;padding:56px 0}
+    .mom-sv-flip .mom-sv-fig{order:2}
+  }
+
+  /* Yelp review bands */
+  .mom-sv-rv{background:var(--blanket);padding:60px 0 68px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .mom-sv-rv-head{max-width:640px;margin:0 auto 34px;text-align:center}
+  .mom-sv-rv-eyebrow{margin:0 0 6px;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+  .mom-sv-rv-title{margin:0;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.15;font-weight:800;letter-spacing:-.015em}
+  .mom-sv-rv-grid{display:grid;grid-template-columns:1fr;gap:22px;max-width:520px;margin:0 auto}
+  @media (min-width:900px){.mom-sv-rv-grid{grid-template-columns:repeat(3,1fr);max-width:none;gap:24px}}
+
+  .mom-yc{display:flex;flex-direction:column;min-width:0;margin:0;padding:26px 24px 24px;border-radius:16px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--blue);
+    box-shadow:0 2px 4px rgba(0,0,0,.05),0 12px 30px rgba(11,11,11,.1);transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+  .mom-yc:hover{transform:translateY(-5px);box-shadow:0 4px 8px rgba(0,0,0,.08),0 20px 40px rgba(11,11,11,.16)}
+  .mom-yc-stars{margin:0 0 14px;font-size:1.25rem;line-height:1;letter-spacing:.1em;color:#F5A623}
+  .mom-yc-text{flex:1;margin:0 0 20px;padding:0}
+  .mom-yc-text p{margin:0;font-size:1.02rem;line-height:1.65;color:#2B3440}
+  .mom-yc-by{display:flex;flex-direction:column;gap:2px;padding-top:16px;border-top:1px solid var(--line)}
+  .mom-yc-name{font-size:1rem;font-weight:800;color:var(--ink)}
+  .mom-yc-src{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+
+  /* CTA band */
+  .mom-sv-cta{position:relative;overflow:hidden;color:#fff;text-align:center;padding:72px 20px 76px;
+    background:radial-gradient(900px 420px at 50% -10%,rgba(31,95,217,.38),transparent 70%),var(--ink)}
+  .mom-sv-cta h2{margin:0 0 10px;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;font-weight:800;letter-spacing:-.015em;text-shadow:0 2px 3px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.4)}
+  .mom-sv-cta p{margin:0 auto 26px;max-width:540px;font-size:1.05rem;line-height:1.55;color:rgba(255,255,255,.78)}
+  .mom-sv-cta-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+  .mom-sv-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 34px;border-radius:8px;
+    color:#fff;font-size:1.05rem;font-weight:800;text-decoration:none;white-space:nowrap;
+    box-shadow:0 6px 20px rgba(0,0,0,.35);transition:background .2s,transform .2s}
+  .mom-sv-btn svg{width:22px;height:22px;display:block;flex:none}
+  .mom-sv-btn:hover{transform:translateY(-2px)}
+  .mom-sv-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .mom-sv-btn-quote{background:var(--blue)}
+  .mom-sv-btn-quote:hover{background:#3A74E6}
+  .mom-sv-btn-call{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.55)}
+  .mom-sv-btn-call:hover{background:rgba(255,255,255,.22)}
+  @media (max-width:600px){
+    .mom-sv-cta-btns{flex-direction:column;align-items:center}
+    .mom-sv-btn{width:100%;max-width:420px}
+  }
+
+  /* Fade-up entrance (JS only) */
+  .mom-js .mom-sv-row{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+  .mom-js .mom-sv-row.is-in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .mom-js .mom-sv-row{opacity:1;transform:none;transition:none}
+    .mom-sv-link,.mom-sv-link svg,.mom-sv-btn,.mom-sv-jump a,.mom-yc{transition:none}
+  }
+</style>
+
+<main class="mom-sv" id="mom-sv">
+
+  <section class="mom-sv-intro" aria-labelledby="mom-sv-h">
+    <div class="mom-sv-wrap">
+      <h2 class="mom-sv-h2" id="mom-sv-h">Moving Services Built Around You</h2>
+      <p class="mom-sv-lead">Whether it&rsquo;s a small apartment, a full household or an office, our crew handles every step with care. Pick the service you need below, or call us and we&rsquo;ll help you figure it out.</p>
+      <nav class="mom-sv-jump" aria-label="Services">
+        <a href="#local-moves">Local Moves</a>
+        <a href="#long-distance-moves">Long Distance</a>
+        <a href="#packing-unpacking">Packing &amp; Unpacking</a>
+        <a href="#loading-unloading">Loading &amp; Unloading</a>
+        <a href="#commercial-moves">Commercial &amp; Office</a>
+        <a href="#specialty-items">Specialty Items</a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="mom-sv-list">
+    <div class="mom-sv-wrap">
+
+      <!-- 1 -->
+      <article class="mom-sv-row" id="local-moves">
+        <div class="mom-sv-fig">
+          <div class="mom-sv-media">
+            <img data-photo="Service Detail Photo 1" data-size="w1200" alt="Move Out Men crew handling a local move" style="--pos:50% 20%" hidden>
+            <svg class="mom-sv-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+        </div>
+        <div>
+          <h3 class="mom-sv-name">Local Moves</h3>
+          <p class="mom-sv-text">Moving across town or across the south suburbs? We handle it door to door, so you can focus on everything else on your list.</p>
+          <ul class="mom-sv-pts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Homes, apartments and condos of any size</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Careful handling of furniture and boxes</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Clear, upfront pricing before moving day</li>
+          </ul>
+          <a class="mom-sv-link" href="https://moveoutmen.net/contact">Get a local moving quote<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="mom-sv-row mom-sv-flip" id="long-distance-moves">
+        <div class="mom-sv-fig">
+          <div class="mom-sv-media">
+            <img data-photo="Service Detail Photo 2" data-size="w1200" alt="Move Out Men truck ready for a long distance move" style="--pos:50% 20%" hidden>
+            <svg class="mom-sv-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
+          </div>
+        </div>
+        <div>
+          <h3 class="mom-sv-name">Long Distance Moves</h3>
+          <p class="mom-sv-text">Moving out of state is a big job. We plan it carefully and keep you informed from the first call to the final box.</p>
+          <ul class="mom-sv-pts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Well-planned routes and scheduling</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Clear communication every mile</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Your belongings protected for the long haul</li>
+          </ul>
+          <a class="mom-sv-link" href="https://moveoutmen.net/contact">Get a long distance quote<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="mom-sv-row" id="packing-unpacking">
+        <div class="mom-sv-fig">
+          <div class="mom-sv-media">
+            <img data-photo="Service Detail Photo 3" data-size="w1200" alt="Move Out Men crew packing household items" hidden>
+            <svg class="mom-sv-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg>
+          </div>
+        </div>
+        <div>
+          <h3 class="mom-sv-name">Packing &amp; Unpacking</h3>
+          <p class="mom-sv-text">Skip the boxes and bubble wrap. Our crew wraps, packs and unpacks your belongings so you can settle in faster.</p>
+          <ul class="mom-sv-pts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Full-house or room-by-room packing</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Careful wrapping of fragile items</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Unpacking so your new place feels like home</li>
+          </ul>
+          <a class="mom-sv-link" href="https://moveoutmen.net/contact">Ask about packing help<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- CUSTOMER REVIEWS (plain text cards, no outside links) -->
+  <section class="mom-sv-rv" id="mom-rv-1" aria-labelledby="mom-rv-1-h">
+    <div class="mom-sv-wrap">
+      <div class="mom-sv-rv-head">
+        <p class="mom-sv-rv-eyebrow">Real Reviews</p>
+        <h2 class="mom-sv-rv-title" id="mom-rv-1-h">What Our Customers Say</h2>
+      </div>
+      <div class="mom-sv-rv-grid">
+        <figure class="mom-yc">
+          <!-- CONFIRM RATING: stars below are a placeholder -->
+          <p class="mom-yc-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <blockquote class="mom-yc-text">
+            <p>Had a great experience using them today. Reasonably priced, efficient, they actually seemed happy to help. Would use them again in a heartbeat!</p>
+          </blockquote>
+          <figcaption class="mom-yc-by"><span class="mom-yc-name">Jay T.</span><span class="mom-yc-src">Yelp review</span></figcaption>
+        </figure>
+        <figure class="mom-yc">
+          <!-- CONFIRM RATING: stars below are a placeholder -->
+          <p class="mom-yc-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <blockquote class="mom-yc-text">
+            <p>We used Move Out Men for our son’s move out to college. Prompt, professional and fast! Would highly recommend.</p>
+          </blockquote>
+          <figcaption class="mom-yc-by"><span class="mom-yc-name">Angelique D.</span><span class="mom-yc-src">Yelp review</span></figcaption>
+        </figure>
+        <figure class="mom-yc">
+          <!-- CONFIRM RATING: stars below are a placeholder -->
+          <p class="mom-yc-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <blockquote class="mom-yc-text">
+            <p>The best movers I have ever had. All the boys were SO kind and such hard workers. I would hire again in a heartbeat and they were worth every penny. Will never use another company again.</p>
+          </blockquote>
+          <figcaption class="mom-yc-by"><span class="mom-yc-name">Lauren G.</span><span class="mom-yc-src">Yelp review</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="mom-sv-list">
+    <div class="mom-sv-wrap">
+
+
+      <!-- 4 -->
+      <article class="mom-sv-row mom-sv-flip" id="loading-unloading">
+        <div class="mom-sv-fig">
+          <div class="mom-sv-media">
+            <img data-photo="Service Detail Photo 4" data-size="w1200" alt="Move Out Men crew loading a truck" hidden>
+            <svg class="mom-sv-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+          </div>
+        </div>
+        <div>
+          <h3 class="mom-sv-name">Loading &amp; Unloading</h3>
+          <p class="mom-sv-text">Already have a truck or a container? We provide the muscle and the know-how to load and unload safely and quickly.</p>
+          <ul class="mom-sv-pts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Rental trucks, PODS-style containers and more</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Smart loading so items arrive in good shape</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>No heavy lifting for you</li>
+          </ul>
+          <a class="mom-sv-link" href="https://moveoutmen.net/contact">Book loading help<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="mom-sv-row" id="commercial-moves">
+        <div class="mom-sv-fig">
+          <div class="mom-sv-media">
+            <img data-photo="Service Detail Photo 5" data-size="w1200" alt="Move Out Men crew moving office furniture" hidden>
+            <svg class="mom-sv-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10M2 21h20M8 8h2M8 12h2M8 16h2"/></svg>
+          </div>
+        </div>
+        <div>
+          <h3 class="mom-sv-name">Commercial &amp; Office Moves</h3>
+          <p class="mom-sv-text">Keep your business running. We plan office and storefront moves to keep downtime low and your equipment safe.</p>
+          <ul class="mom-sv-pts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Offices, retail spaces and small businesses</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Careful handling of desks, files and equipment</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Scheduling that works around your business</li>
+          </ul>
+          <a class="mom-sv-link" href="https://moveoutmen.net/contact">Plan your business move<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="mom-sv-row mom-sv-flip" id="specialty-items">
+        <div class="mom-sv-fig">
+          <div class="mom-sv-media">
+            <img data-photo="Service Detail Photo 6" data-size="w1200" alt="Move Out Men crew moving a specialty item" hidden>
+            <svg class="mom-sv-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M10 3 8 9l4 12 4-12-2-6"/></svg>
+          </div>
+        </div>
+        <div>
+          <h3 class="mom-sv-name">Specialty Items</h3>
+          <p class="mom-sv-text">Some things need extra protection and experience. Tell us what you&rsquo;re moving and we&rsquo;ll plan it the right way.</p>
+          <ul class="mom-sv-pts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Pianos, safes and other heavy items</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Antiques and fragile furniture</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>A plan made around your specific piece</li>
+          </ul>
+          <a class="mom-sv-link" href="https://moveoutmen.net/contact">Ask about specialty items<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- CUSTOMER REVIEWS (plain text cards, no outside links) -->
+  <section class="mom-sv-rv" id="mom-rv-2" aria-labelledby="mom-rv-2-h">
+    <div class="mom-sv-wrap">
+      <div class="mom-sv-rv-head">
+        <p class="mom-sv-rv-eyebrow">Real Customers</p>
+        <h2 class="mom-sv-rv-title" id="mom-rv-2-h">Trusted by Your Neighbors</h2>
+      </div>
+      <div class="mom-sv-rv-grid">
+        <figure class="mom-yc">
+          <!-- CONFIRM RATING: stars below are a placeholder -->
+          <p class="mom-yc-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <blockquote class="mom-yc-text">
+            <p>This was the BEST decision I made in an out of state move, including the decision to move itself. Jeff and team were caring, responsive, and professional. The care in making sure all my belongings were protected and loaded securely on the truck, the communication along the way, and the unloading on time AS promised the next day more than exceeded my expectations! I’ve heard horror stories of van lines taking 2-3 weeks to arrive in out of state moves... Jeff and son arrived the next morning! And my belongings were not commingled with others’. Happy to report ALL items were accounted for and not a single piece was damaged. Jeff, kudos! I’m keeping your name and number for my return move, too! Can’t go wrong with this company!!!</p>
+          </blockquote>
+          <figcaption class="mom-yc-by"><span class="mom-yc-name">Michelle J.</span><span class="mom-yc-src">Yelp review</span></figcaption>
+        </figure>
+        <figure class="mom-yc">
+          <!-- CONFIRM RATING: stars below are a placeholder -->
+          <p class="mom-yc-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <blockquote class="mom-yc-text">
+            <p>Dealt with (Justin), who is connected to the owners. Nice kid, he came out and gave us a quote. My in-laws are moving out of state and kindly giving us their furniture, which is fairly new and would be an upgrade over what we have. I got the quote, seemed fair and they did the move and everything went spectacular. Pleasant people, kind and responsive, didn’t break anything, no issues. Moved extra stuff around, it wasn’t part of our original agreement,, and everything was a great experience. Would be happy to use them again and probably Will as my son will be moving out this fall from my house to an apartment. When that happens, they will be getting the first call for my business. Give them a quick dial, try them out, you won’t be disappointed. You might just be surprised how affordable they are.</p>
+          </blockquote>
+          <figcaption class="mom-yc-by"><span class="mom-yc-name">Tim T.</span><span class="mom-yc-src">Yelp review</span></figcaption>
+        </figure>
+        <figure class="mom-yc">
+          <!-- CONFIRM RATING: stars below are a placeholder -->
+          <p class="mom-yc-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <blockquote class="mom-yc-text">
+            <p>We highly, highly recommend MOM. They helped us with a move from the western suburbs into the city on a hot day. They arrived right on time, were efficient in loading the truck and took great care protecting our furniture. They went the extra mile (and then some!) when we learned that the elevator in the new place was broken. Without hesitation, they carried our possessions up to the third floor. They did all of this with an extremely friendly and professional demeanor. We were thoroughly impressed and recommend whole heartedly!</p>
+          </blockquote>
+          <figcaption class="mom-yc-by"><span class="mom-yc-name">P K.</span><span class="mom-yc-src">Yelp review</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="mom-sv-cta" aria-labelledby="mom-sv-cta-h">
+    <h2 id="mom-sv-cta-h">Not Sure What You Need?</h2>
+    <p>Tell us about your move and we&rsquo;ll recommend the right service and send you a free quote.</p>
+    <div class="mom-sv-cta-btns">
+      <a class="mom-sv-btn mom-sv-btn-quote" href="https://moveoutmen.net/contact">Request a Quote<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="mom-sv-btn mom-sv-btn-call" href="tel:+16306264641" aria-label="Call Move Out Men at 630-626-4641"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>630-626-4641</a>
+    </div>
+  </section>
+
+</main>
+
+
+<script>
+(function () {
+  /* Same Google Sheet as the rest of the site. Rows "Service Detail Photo 1" ... "Service Detail Photo 6" (separate from the home page teaser photos). */
+  var SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTgUBeD7uW-35jjVCXv0PUxZakZ__3rqiN8vcPjxaD1MMDu5MuXXEj_bYRIGIMcWFSwIFnRLawkrYNP/pub?gid=0&single=true&output=csv';
+
+  var s = document.getElementById('mom-sv');
+  if (!s) return;
+
+  /* Fade each row in as it scrolls into view */
+  var rows = Array.prototype.slice.call(s.querySelectorAll('.mom-sv-row'));
+  if (!('IntersectionObserver' in window)) { rows.forEach(function (r) { r.classList.add('is-in'); }); }
+  else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    rows.forEach(function (r) { io.observe(r); });
+  }
+
+  /* Photos from Google Drive */
+  var imgs = Array.prototype.slice.call(s.querySelectorAll('img[data-photo]'));
+  function drive(link, size) {
+    link = (link || '').trim();
+    if (!link) return '';
+    var m = link.match(/\/file\/d\/([\w-]+)/) || link.match(/[?&]id=([\w-]+)/) || link.match(/\/d\/([\w-]+)/);
+    return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=' + (size || 'w1200') : link;
+  }
+  function parseCSV(t) {
+    var rows = [], row = [], cell = '', q = false, i, c;
+    for (i = 0; i < t.length; i++) {
+      c = t[i];
+      if (q) { if (c === '"' && t[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') q = false; else cell += c; }
+      else if (c === '"') q = true;
+      else if (c === ',') { row.push(cell); cell = ''; }
+      else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += c;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  function apply(img, url) {
+    if (!url) return;
+    img.onload = function () { img.hidden = false; img.parentElement.classList.add('has-photo'); };
+    img.onerror = function () { console.warn('Service photo could not be loaded:', url); };
+    img.src = url;
+  }
+  function run(map) {
+    imgs.forEach(function (img) {
+      var key = img.getAttribute('data-photo').trim().toLowerCase();
+      apply(img, drive(map[key] || img.getAttribute('data-drive'), img.getAttribute('data-size')));
+    });
+  }
+  if (!SHEET_CSV_URL) { run({}); return; }
+  fetch(SHEET_CSV_URL)
+    .then(function (r) { return r.text(); })
+    .then(function (t) {
+      var map = {};
+      parseCSV(t).forEach(function (r) { if (r[0] && r[1]) map[r[0].trim().toLowerCase()] = r[1].trim(); });
+      run(map);
+    })
+    .catch(function () { run({}); });
+})();
+</script>
+<!-- ============ END SERVICES PAGE BODY ============ -->
+
+<!-- ============ COPY FROM HERE: FOOTER (paste after your last section, just before </body>) ============ -->
+<style>
+  .mom-ft{--ink:#0B0B0B;--blue:#1F5FD9;--blue-dark:#1749A8;--blanket:#EEF1F4;--line:#D6DCE3;
+    position:relative;background:#fff;color:var(--ink);border-top:4px solid var(--blue);padding:56px 20px 26px;text-align:center;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .mom-ft *,.mom-ft *::before,.mom-ft *::after{box-sizing:border-box}
+  .mom-ft ul{list-style:none;margin:0;padding:0}
+  .mom-ft a{color:inherit;text-decoration:none}
+  .mom-ft :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+  .mom-ft-in{display:flex;flex-direction:column;align-items:center;max-width:1200px;margin:0 auto}
+
+  /* 1. Logo (Google Sheet row "Footer Logo"; shows the name as text until it loads) */
+  .mom-ft-logo{display:flex;align-items:center;justify-content:center;min-height:60px}
+  .mom-ft-logo img{display:block;max-height:110px;max-width:min(78vw,320px);width:auto;height:auto}
+  .mom-ft-logo img[hidden]{display:none}
+  .mom-ft-logo:hover img{opacity:.9}
+  .mom-ft-ph{font-size:1.9rem;font-weight:800;letter-spacing:-.01em}
+  .has-photo>.mom-ft-ph{display:none}
+
+  /* 2. Social links, directly under the logo */
+  .mom-ft-social{display:flex;justify-content:center;gap:18px;margin-top:26px}
+  .mom-ft-social a{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:14px;
+    transition:transform .2s,filter .2s}
+  .mom-ft-social a:hover{transform:translateY(-4px);filter:drop-shadow(0 8px 10px rgba(11,11,11,.25))}
+  .mom-ft-social svg{width:50px;height:50px;display:block}
+
+  /* 3. Phone, directly under the social links */
+  .mom-ft-phone{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:1.4rem;font-weight:800;letter-spacing:.01em}
+  .mom-ft-phone svg{width:22px;height:22px;display:block;color:var(--blue)}
+  .mom-ft-phone:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+
+  .mom-ft-copy{width:100%;max-width:1200px;margin:38px auto 0;padding-top:20px;border-top:1px solid var(--line);
+    font-size:.85rem;color:#5B6572}
+  .mom-ft-copy p{margin:0}
+
+  @media (prefers-reduced-motion:reduce){.mom-ft-social a{transition:none}}
+</style>
+
+<footer class="mom-ft" id="mom-footer">
+  <div class="mom-ft-in">
+
+    <!-- LOGO -->
+    <a class="mom-ft-logo" href="https://moveoutmen.net/" aria-label="Move Out Men, home">
+      <img data-photo="Footer Logo" data-size="w800" data-drive="" alt="Move Out Men logo" hidden>
+      <span class="mom-ft-ph">Move Out Men</span>
+    </a>
+
+    <!-- SOCIAL LINKS -->
+    <ul class="mom-ft-social" aria-label="Move Out Men on social media">
+      <li>
+        <a href="https://www.facebook.com/MoveOutMen/" target="_blank" rel="noopener noreferrer" aria-label="Move Out Men on Facebook (opens in a new tab)">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11.5" fill="#fff"/><path fill="#1877F2" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/moveoutmenmoving/" target="_blank" rel="noopener noreferrer" aria-label="Move Out Men on Instagram (opens in a new tab)">
+          <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><defs><linearGradient id="mom-ig-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".25" stop-color="#FA7E1E"/><stop offset=".5" stop-color="#D62976"/><stop offset=".75" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="1" y="1" width="46" height="46" rx="12" fill="url(#mom-ig-grad)"/><rect x="11.5" y="11.5" width="25" height="25" rx="7.5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="6.2" fill="none" stroke="#fff" stroke-width="3"/><circle cx="31.4" cy="16.6" r="1.9" fill="#fff"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://share.google/dlC8kEmtPjWABuWgC" target="_blank" rel="noopener noreferrer" aria-label="Move Out Men on Google (opens in a new tab)">
+          <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="23" fill="#fff" stroke="#D6DCE3" stroke-width="2"/><g transform="translate(12 12) scale(.5)"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></g></svg>
+        </a>
+      </li>
+    </ul>
+
+    <!-- PHONE -->
+    <a class="mom-ft-phone" href="tel:+16306264641" aria-label="Call Move Out Men at 630-626-4641">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+      630-626-4641
+    </a>
+
+  </div>
+
+  <div class="mom-ft-copy">
+    <p>&copy; <span id="mom-ft-year">2026</span> Move Out Men. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  /* ===== Same Google Sheet as the rest of the page (published as CSV) =====
+     Row: "Footer Logo" in column A, Google Drive link in column B.
+     (Want the same logo as the hero? Paste that same Drive link in this row.) */
+  var SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTgUBeD7uW-35jjVCXv0PUxZakZ__3rqiN8vcPjxaD1MMDu5MuXXEj_bYRIGIMcWFSwIFnRLawkrYNP/pub?gid=0&single=true&output=csv';
+  /* ===================================================================== */
+
+  var f = document.getElementById('mom-footer');
+  if (!f) return;
+
+  var yr = document.getElementById('mom-ft-year');
+  if (yr) yr.textContent = new Date().getFullYear();
+
+  var imgs = Array.prototype.slice.call(f.querySelectorAll('img[data-photo]'));
+  function drive(link, size) {
+    link = (link || '').trim();
+    if (!link) return '';
+    var m = link.match(/\/file\/d\/([\w-]+)/) || link.match(/[?&]id=([\w-]+)/) || link.match(/\/d\/([\w-]+)/);
+    return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=' + (size || 'w800') : link;
+  }
+  function parseCSV(t) {
+    var rows = [], row = [], cell = '', q = false, i, c;
+    for (i = 0; i < t.length; i++) {
+      c = t[i];
+      if (q) { if (c === '"' && t[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') q = false; else cell += c; }
+      else if (c === '"') q = true;
+      else if (c === ',') { row.push(cell); cell = ''; }
+      else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += c;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  function apply(img, url) {
+    if (!url) return;
+    img.onload = function () { img.hidden = false; img.parentElement.classList.add('has-photo'); };
+    img.onerror = function () { console.warn('Footer logo could not be loaded:', url); };
+    img.src = url;
+  }
+  function run(map) {
+    imgs.forEach(function (img) {
+      var key = img.getAttribute('data-photo').trim().toLowerCase();
+      apply(img, drive(map[key] || img.getAttribute('data-drive'), img.getAttribute('data-size')));
+    });
+  }
+  if (!SHEET_CSV_URL) { run({}); return; }
+  fetch(SHEET_CSV_URL)
+    .then(function (r) { return r.text(); })
+    .then(function (t) {
+      var map = {};
+      parseCSV(t).forEach(function (r) { if (r[0] && r[1]) map[r[0].trim().toLowerCase()] = r[1].trim(); });
+      run(map);
+    })
+    .catch(function () { run({}); });
+})();
+</script>
+<!-- ============ COPY TO HERE ============ -->
+
+</body>
+</html>
